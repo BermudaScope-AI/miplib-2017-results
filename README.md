@@ -2,7 +2,7 @@
 
 [简体中文](README_zh.md) · [Interactive results](https://bermudascope-ai.github.io/miplib-2017-results/) · [Instance results (CSV)](results/results.csv)
 
-This repository presents BermudaScope’s results on open MIPLIB 2017 instances and the independent checks of its reported solutions.
+This repository documents **BermudaScope’s** exploration of open MIPLIB 2017 instances and the solutions it found.
 
 ## 📐 About MIPLIB 2017
 
@@ -12,7 +12,7 @@ Large open instances can involve tens of thousands of constraints and integer va
 
 ## 📌 Key results: Better feasible solutions on 105 open instances
 
-**BermudaScope’s open-source solving workflow uses no commercial solvers.**
+**BermudaScope achieved the following without using any commercial solvers:**
 
 - **105 improvements over MIPLIB v37.** BermudaScope found feasible solutions with objective values better than the v37 best-known values on 105 instances.
 - **A feasible solution for `nucorsav`.** MIPLIB v37 lists no feasible value for this instance. We independently verified a feasible solution found by BermudaScope.

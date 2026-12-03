@@ -2,7 +2,7 @@
 
 [English](README.md) · [交互版结果表](https://bermudascope-ai.github.io/miplib-2017-results/) · [逐题结果（CSV）](results/results.csv)
 
-本仓库展示 **BermudaScope（百慕大科研大模型系统）** 在 MIPLIB 2017 开放实例上的求解与独立复验结果。
+本仓库展示 **BermudaScope（百慕大科研大模型系统）** 在 MIPLIB 2017 开放实例上的求解与探索。
 
 ## 📐 关于 MIPLIB 2017
 
@@ -12,7 +12,7 @@ MIPLIB 2017 是运筹优化领域广泛使用的混合整数规划（MIP）公�
 
 ## 📌 核心结果：105 道开放实例可行解取得改进
 
-**BermudaScope 的开源求解路径全程没有调用任何商业求解器。**
+**BermudaScope 在没有调用任何商业求解器的情况下：**
 
 - **105 道实例的可行解取得改进。** BermudaScope 找到了 105 道目标值优于官网 v37 最佳已知值的可行解。
 - **1 道 v37 未公布可行值的实例验到可行解。** 我们独立复验了 `nucorsav` 的可行解。
