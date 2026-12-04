@@ -1,6 +1,6 @@
 # MIPLIB 2017 开放实例的更优可行解
 
-[English](README.md) · [交互版结果表](https://bermudascope-ai.github.io/miplib-2017-results/) · [逐题结果（CSV）](results/results.csv)
+[English](README.md) · [交互版结果表](https://bermudascope-ai.github.io/miplib-2017-results/)
 
 本仓库展示 **BermudaScope（百慕大科研大模型系统）** 在 MIPLIB 2017 开放实例上的求解与探索。
 

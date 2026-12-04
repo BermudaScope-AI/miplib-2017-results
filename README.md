@@ -1,6 +1,6 @@
 # Better feasible solutions for open MIPLIB 2017 instances
 
-[简体中文](README_zh.md) · [Interactive results](https://bermudascope-ai.github.io/miplib-2017-results/) · [Instance results (CSV)](results/results.csv)
+[简体中文](README_zh.md) · [Interactive results](https://bermudascope-ai.github.io/miplib-2017-results/)
 
 This repository documents **BermudaScope’s** exploration of open MIPLIB 2017 instances and the solutions it found.
 
