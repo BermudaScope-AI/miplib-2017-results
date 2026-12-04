@@ -105,19 +105,21 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .table-meta #count { font-weight: 650; color: var(--ink); }
 .scroller { overflow: auto; max-height: 69vh; border-block: 1px solid var(--rule); }
 .scroller:focus-visible { outline-offset: -2px; }
-table { width: 100%; min-width: 850px; table-layout: fixed; border-spacing: 0; border-collapse: separate; }
-col:nth-child(1) { width: 19%; }
-col:nth-child(2) { width: 17%; }
-col:nth-child(3) { width: 27%; }
-col:nth-child(4) { width: 23%; }
-col:nth-child(5) { width: 14%; }
+table { width: 100%; min-width: 61rem; table-layout: fixed; border-spacing: 0; border-collapse: separate; }
+col:nth-child(1) { width: 21%; }
+col:nth-child(2) { width: 25%; }
+col:nth-child(3) { width: 23%; }
+col:nth-child(4) { width: 20%; }
+col:nth-child(5) { width: 11%; }
 thead th { position: sticky; top: 0; z-index: 2; background: var(--heading); border-bottom: 1px solid var(--rule); text-align: left; font-size: .79rem; color: var(--muted); }
 th, td { padding: .62rem .77rem; line-height: 1.4; vertical-align: middle; overflow-wrap: anywhere; }
 thead th:nth-child(n+2):nth-child(-n+4), .number { text-align: right; }
-.sort { background: none; border: 0; padding: .12rem 0; font-weight: 640; text-align: inherit; }
+.sort { display: inline-flex; align-items: center; gap: .35rem; max-width: 100%; background: none; border: 0; padding: .12rem 0; font-weight: 640; text-align: inherit; }
+.sort-label { min-width: 0; overflow-wrap: normal; text-wrap: balance; }
+thead th:first-child .sort-label { white-space: nowrap; }
 .sort[disabled] { color: inherit; cursor: default; }
 .sort:not(:disabled):hover { color: var(--ink); text-decoration: underline; }
-.sort .arrow { display: inline-block; padding-left: .23rem; color: var(--muted); }
+.sort .arrow { flex: none; color: var(--muted); }
 [aria-sort] .arrow { color: var(--accent); }
 tbody tr { --row-surface: var(--surface); }
 tbody tr:nth-child(even) { --row-surface: var(--surface-alt); }
@@ -207,10 +209,10 @@ tbody th { z-index: 1; }
         <colgroup><col><col><col><col><col></colgroup>
         <thead>
           <tr>
-            <th scope="col" aria-sort="ascending"><button class="sort" data-column="0" type="button" disabled>MIPLIB open instance<span class="arrow" aria-hidden="true">↑</span></button></th>
-            <th scope="col"><button class="sort" data-column="1" type="button" disabled>Best feasible solution on MIPLIB<span class="arrow" aria-hidden="true">↕</span></button></th>
-            <th scope="col"><button class="sort" data-column="2" type="button" disabled>Solution by Bermuda<span class="arrow" aria-hidden="true">↕</span></button></th>
-            <th scope="col"><button class="sort" data-column="3" type="button" disabled>Absolute improvement<span class="arrow" aria-hidden="true">↕</span></button></th>
+            <th scope="col" aria-sort="ascending"><button class="sort" data-column="0" type="button" disabled><span class="sort-label">MIPLIB open instance</span><span class="arrow" aria-hidden="true">↑</span></button></th>
+            <th scope="col"><button class="sort" data-column="1" type="button" disabled><span class="sort-label">Best feasible solution on MIPLIB</span><span class="arrow" aria-hidden="true">↕</span></button></th>
+            <th scope="col"><button class="sort" data-column="2" type="button" disabled><span class="sort-label">Solution by Bermuda</span><span class="arrow" aria-hidden="true">↕</span></button></th>
+            <th scope="col"><button class="sort" data-column="3" type="button" disabled><span class="sort-label">Absolute improvement</span><span class="arrow" aria-hidden="true">↕</span></button></th>
             <th scope="col">Result</th>
           </tr>
         </thead>
