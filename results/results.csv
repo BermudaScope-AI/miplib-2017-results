@@ -40,7 +40,7 @@ fastxgemm-n3r23s5t6,https://miplib.zib.de/instance_details_fastxgemm-n3r23s5t6.h
 fhnw-binpack4-58,https://miplib.zib.de/instance_details_fhnw-binpack4-58.html,,,,,,,--,
 fhnw-binschedule0,https://miplib.zib.de/instance_details_fhnw-binschedule0.html,15958.0,,,,,,--,
 fhnw-binschedule1,https://miplib.zib.de/instance_details_fhnw-binschedule1.html,55158.0,,,,,,--,
-fhnw-binschedule2,https://miplib.zib.de/instance_details_fhnw-binschedule2.html,2428,2427.999999,0.000001,no,passes_tolerances,open,improved,
+fhnw-binschedule2,https://miplib.zib.de/instance_details_fhnw-binschedule2.html,2428,,0.000001,no,passes_tolerances,open,improved,
 fhnw-schedule-paira100,https://miplib.zib.de/instance_details_fhnw-schedule-paira100.html,-15.1131226682367,-15.1131278994267565372139,0.0000052311900565372139,no,passes_tolerances,open,improved,
 fhnw-schedule-paira200,https://miplib.zib.de/instance_details_fhnw-schedule-paira200.html,-19.3699612046452,,,,,,--,
 fhnw-schedule-paira400,https://miplib.zib.de/instance_details_fhnw-schedule-paira400.html,-36.27696674236886,,,,,,--,
