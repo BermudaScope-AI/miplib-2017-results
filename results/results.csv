@@ -2,7 +2,7 @@ instance,miplib_url,v37_best,verified_objective,absolute_improvement,objective_a
 allcolor58,https://miplib.zib.de/instance_details_allcolor58.html,42.0,,,,,,--,
 assign1-10-4,https://miplib.zib.de/instance_details_assign1-10-4.html,422,,,,,,--,
 bab3,https://miplib.zib.de/instance_details_bab3.html,-656214.9542,,,,,,--,
-bharat,https://miplib.zib.de/instance_details_bharat.html,4032572.9984584,4017116.811736059196298486,15456.186722340803701514,no,passes_tolerances,open,improved,
+bharat,https://miplib.zib.de/instance_details_bharat.html,4032572.9984584,3994171.021626990309329152,38401.976831409690670848,no,passes_tolerances,open,improved,
 bley_xs1,https://miplib.zib.de/instance_details_bley_xs1.html,3855895.859999982,,,,,,--,
 bley_xs1noM,https://miplib.zib.de/instance_details_bley_xs1noM.html,3855895.86,,,,,,--,
 bmocbd3,https://miplib.zib.de/instance_details_bmocbd3.html,-373568021.469342,-373587177.898114230653491855283032994722,19156.428772230653491855283032994722,no,passes_tolerances,open,improved,
