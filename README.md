@@ -8,13 +8,13 @@ This repository documents **BermudaScope’s** exploration of open MIPLIB 2017 i
 
 MIPLIB 2017 is a widely used public benchmark library for mixed-integer programming (MIP). It brings together challenging optimization models from academic research and industrial applications and has long served to evaluate solvers and optimization algorithms. MIPLIB marks instances as **Open** when they have yet to be reported solved and maintains the best-known objective value for each instance with a known feasible solution. [MIPLIB 2017](https://miplib.zib.de/)
 
-Large open instances can involve tens of thousands of constraints and integer variables. Researchers and practitioners often tackle them with commercial solvers such as Gurobi, COPT, and CPLEX, which draw on decades of algorithmic and engineering work. Many open instances remain unresolved for years even with these tools. Improving known solutions with open-source tools and custom algorithms requires understanding the structure of each model and turning that insight into instance-specific formulations and search methods. This evaluation covers the **212 open instances** listed by MIPLIB and uses the published **v37** values as a common baseline. [MIPLIB open instances](https://miplib.zib.de/tag_open.html)
+Large open instances can involve tens of thousands of constraints and integer variables. Researchers and practitioners often tackle them with commercial solvers such as Gurobi, COPT, and CPLEX, which draw on decades of algorithmic and engineering work. Many open instances remain unresolved for years even with these tools. Improving known solutions with open-source tools and custom algorithms requires understanding the structure of each model and turning that insight into instance-specific formulations and search methods. This evaluation covers the **212 open instances** listed by MIPLIB and uses published MIPLIB results as the comparison baseline. [MIPLIB open instances](https://miplib.zib.de/tag_open.html)
 
-## 📌 Key results: Better feasible solutions on 105 open instances
+## 📌 Key results: Better feasible solutions on 106 open instances
 
 **BermudaScope achieved the following without using any commercial solvers:**
 
-- **105 improvements over MIPLIB v37.** BermudaScope found feasible solutions with objective values better than the v37 best-known values on 105 instances.
+- **Better feasible solutions on 106 instances.** The independently verified objective values improve on the corresponding MIPLIB baselines.
 - **A feasible solution for `nucorsav`.** MIPLIB v37 lists no feasible value for this instance. We independently verified a feasible solution found by BermudaScope.
 - **Independent checks on the original models.** We recomputed and verified all reported solutions against the original MIPLIB MPS files using the feasibility tolerances described in the MIPLIB 2017 paper. Some solutions satisfy the original models with zero violations.
 

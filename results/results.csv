@@ -1,4 +1,4 @@
-MIPLIB open instance,URL,Best feasible solution on MIPLIB (v37),Solution by Bermuda,absolute_improvement,objective_approximate,feasibility,global_optimality,result,zero_violation_objective
+MIPLIB open instance,URL,Best feasible solution on MIPLIB,Solution by Bermuda,absolute_improvement,objective_approximate,feasibility,global_optimality,result,zero_violation_objective
 allcolor58,https://miplib.zib.de/instance_details_allcolor58.html,42.0,,,,,,--,
 assign1-10-4,https://miplib.zib.de/instance_details_assign1-10-4.html,422,,,,,,--,
 bab3,https://miplib.zib.de/instance_details_bab3.html,-656214.9542,,,,,,--,
@@ -8,7 +8,7 @@ bley_xs1noM,https://miplib.zib.de/instance_details_bley_xs1noM.html,3855895.86,,
 bmocbd3,https://miplib.zib.de/instance_details_bmocbd3.html,-373568021.469342,-373587177.898114230653491855283032994722,19156.428772230653491855283032994722,no,passes_tolerances,open,improved,
 bppc6-06,https://miplib.zib.de/instance_details_bppc6-06.html,208,,,,,,--,
 cdc7-4-3-2,https://miplib.zib.de/instance_details_cdc7-4-3-2.html,-333.0,,,,,,--,
-cdma,https://miplib.zib.de/instance_details_cdma.html,-2.48e+16,,,,,,--,
+cdma,https://miplib.zib.de/instance_details_cdma.html,-24778479031200822.518875653652358149638218971939475,-24778769461143883.63761247158666686071237,290429943061.118736817934308711074151028060525,no,passes_tolerances,open,improved,
 circ10-3,https://miplib.zib.de/instance_details_circ10-3.html,242.0,,,,,,--,
 cmflsp40-36-2-10,https://miplib.zib.de/instance_details_cmflsp40-36-2-10.html,66452234.49456009,66430040.80256322373334362962597644,22193.69199686626665637037402356,no,passes_tolerances,open,improved,
 cmflsp60-36-2-6,https://miplib.zib.de/instance_details_cmflsp60-36-2-6.html,73891245.38458699,,,,,,--,
