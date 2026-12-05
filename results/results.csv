@@ -180,7 +180,7 @@ seqsolve2short4288,https://miplib.zib.de/instance_details_seqsolve2short4288.htm
 seqsolve3short4288excess384,https://miplib.zib.de/instance_details_seqsolve3short4288excess384.html,-40035.0,-40037,2.0,no,zero_violations,open,improved,
 set3-09,https://miplib.zib.de/instance_details_set3-09.html,176497.15,,,,,,--,
 set3-16,https://miplib.zib.de/instance_details_set3-16.html,134040.4097522878,,,,,,--,
-shipsched,https://miplib.zib.de/instance_details_shipsched.html,111919.8337342348,,,,,,--,
+shipsched,https://miplib.zib.de/instance_details_shipsched.html,111919.8337342348,111788.4756252568292560068592971130041480165573375415988266468048095703125,131.3581089779707439931407028869958519834426624584011733531951904296875,no,passes_tolerances,open,improved,
 shs1014,https://miplib.zib.de/instance_details_shs1014.html,22671.19742691877,22671.19346588428619394218055389857228448,0.00396103448380605781944610142771552,no,passes_tolerances,open,improved,
 shs1042,https://miplib.zib.de/instance_details_shs1042.html,11070.7015802402,11070.163277566657504629515559543103324558904,0.538302673542495370484440456896675441096,no,passes_tolerances,open,improved,
 siena1,https://miplib.zib.de/instance_details_siena1.html,10341586.2,10339917.4,1668.8,no,zero_violations,open,improved,
