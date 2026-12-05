@@ -144,7 +144,7 @@ ns1905797,https://miplib.zib.de/instance_details_ns1905797.html,13.98258,13.9225
 ns2122698,https://miplib.zib.de/instance_details_ns2122698.html,68749.99988531263,,,,,,--,
 ns2124243,https://miplib.zib.de/instance_details_ns2124243.html,77459.99169057666,,,,,,--,
 ns930473,https://miplib.zib.de/instance_details_ns930473.html,821466,,,,,,--,
-nsr8k,https://miplib.zib.de/instance_details_nsr8k.html,17974887.99753601,,,,,,--,
+nsr8k,https://miplib.zib.de/instance_details_nsr8k.html,17974887.99753601,17974887.9242588191408,0.0732771908592,no,passes_tolerances,open,improved,
 nucorsav,https://miplib.zib.de/instance_details_nucorsav.html,,73.610642260078234,,no,zero_violations,open,feasible_without_v37,
 pb-gfrd-pnc,https://miplib.zib.de/instance_details_pb-gfrd-pnc.html,8754.0,8749,5.0,no,zero_violations,open,improved,
 pb-grow22,https://miplib.zib.de/instance_details_pb-grow22.html,-449536.0,-449537,1.0,no,zero_violations,open,improved,
