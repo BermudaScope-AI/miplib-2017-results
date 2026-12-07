@@ -7,8 +7,7 @@ This repository documents **BermudaScope’s** exploration of open MIPLIB 2017 i
 ## 🗓️ Timeline
 
 - **Sep 24, 2026** — MIPLIB 2017 **v37** released (212 open instances). ([Release history](https://miplib.zib.de/download.html))
-- **Dec 3, 2026, 18:29 (UTC+8)** — Initial BermudaScope release reporting improvements on **105** open instances against v37. ([First deployment](https://github.com/BermudaScope-AI/miplib-2017-results/actions/runs/47086533094))
-- **Dec 5, 2026, 17:06 (UTC+8)** — Final v37 snapshot with **106** improved instances and a feasible solution for `nucorsav` (107 verified solutions total). ([CSV commit](https://github.com/BermudaScope-AI/miplib-2017-results/blob/c10ddb9b765eef49e8005ac50ec790a67b79de4d/results/results.csv) · [Deployment](https://github.com/BermudaScope-AI/miplib-2017-results/actions/runs/47502479075))
+- **Dec 3–5, 2026** — BermudaScope published its results against the v37 baseline, totaling **106** improved instances and a feasible solution for `nucorsav` (107 verified solutions in all). ([CSV commit](https://github.com/BermudaScope-AI/miplib-2017-results/blob/c10ddb9b765eef49e8005ac50ec790a67b79de4d/results/results.csv) · [Deployment](https://github.com/BermudaScope-AI/miplib-2017-results/actions/runs/47502479075))
 - **Dec 6, 2026** — MIPLIB 2017 **v38** released (210 open instances). ([Announcement](https://miplib.zib.de/news.html))
 
 ---
@@ -29,9 +28,9 @@ Large open instances can involve tens of thousands of constraints and integer va
 
 ### 📁 Result files
 
-- **Original results from our v37 exploration.** The December 5 publication is preserved at its original path. [`results.csv`](results/results.csv)
-- **December 5 results compared with v38.** This one-time comparison pairs the original publication with the MIPLIB v38 release values. [`bermuda-2026-12-05-vs-miplib-v38.csv`](results/bermuda-2026-12-05-vs-miplib-v38.csv)
-- **Ongoing v38 results.** This file follows the original results format and starts with previously verified solutions that improve on v38. Further improvements against v38 will be recorded here. [`results(v38).csv`](results/results%28v38%29.csv)
+- **Original results from our v37 exploration.** [`results.csv`](results/results.csv)
+- **December 5 results compared with v38.** Compares BermudaScope’s published v37 results with the corresponding MIPLIB v38 baseline values for each instance. [`v37-results-vs-v38.csv`](results/v37-results-vs-v38.csv)
+- **Ongoing v38 results.** The initial release includes solutions found and published as part of the v37 evaluation that still improve on the v38 baseline. New solutions found in the v38 evaluation will be added after independent verification. [`results(v38).csv`](results/results%28v38%29.csv)
 
 ## 🔬 BermudaScope’s solving workflow
 

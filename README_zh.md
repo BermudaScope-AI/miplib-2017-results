@@ -7,8 +7,7 @@
 ## 🗓️ 时间线
 
 - **2026 年 9 月 24 日** — MIPLIB 2017 发布 **v37**（212 道开放实例）。（[版本记录](https://miplib.zib.de/download.html)）
-- **2026 年 12 月 3 日 18:29（北京时间）** — BermudaScope 首次发布基于 v37 的结果，共 **105 道**开放实例取得改进。（[首次部署](https://github.com/BermudaScope-AI/miplib-2017-results/actions/runs/47086533094)）
-- **2026 年 12 月 5 日 17:06（北京时间）** — BermudaScope 发布基于 v37 的最终结果，包含 **106 道**改进和 `nucorsav` 的可行解（共 107 个通过复验的解）。（[CSV 提交](https://github.com/BermudaScope-AI/miplib-2017-results/blob/c10ddb9b765eef49e8005ac50ec790a67b79de4d/results/results.csv) · [部署记录](https://github.com/BermudaScope-AI/miplib-2017-results/actions/runs/47502479075)）
+- **2026 年 12 月 3–5 日** — BermudaScope 发布基于 v37 的改进结果，最终包含 **106 道**更优可行解和 `nucorsav` 的可行解（共 107 个通过复验的解）。（[CSV 提交](https://github.com/BermudaScope-AI/miplib-2017-results/blob/c10ddb9b765eef49e8005ac50ec790a67b79de4d/results/results.csv) · [部署记录](https://github.com/BermudaScope-AI/miplib-2017-results/actions/runs/47502479075)）
 - **2026 年 12 月 6 日** — MIPLIB 2017 发布 **v38**（210 道开放实例）。（[官方公告](https://miplib.zib.de/news.html)）
 
 ---
@@ -29,9 +28,9 @@ MIPLIB 2017 是运筹优化领域广泛使用的混合整数规划（MIP）公�
 
 ### 📁 结果文件
 
-- **基于 v37 探索的原始结果。** 保留 12 月 5 日发布的原始文件和路径。[`results.csv`](results/results.csv)
-- **12 月 5 日结果与 v38 的对照。** 固定用于对照当时发布的结果与 MIPLIB v38 发布值。[`bermuda-2026-12-05-vs-miplib-v38.csv`](results/bermuda-2026-12-05-vs-miplib-v38.csv)
-- **v38 持续更新的结果。** 沿用原表格式，首版收录此前复验通过且优于 v38 的解。后续基于 v38 得到的改进也记录在这里。[`results(v38).csv`](results/results%28v38%29.csv)
+- **基于 v37 探索的原始结果。** [`results.csv`](results/results.csv)
+- **12 月 5 日结果与 v38 的对照。** 逐题对照 BermudaScope 基于 v37 发布的结果与 MIPLIB v38 的基准值。[`v37-results-vs-v38.csv`](results/v37-results-vs-v38.csv)
+- **v38 持续更新的结果。** 首版收录此前基于 v37 探索并发布、且在 v38 基线下依然更优的解，后续基于 v38 新发现的解也将在独立复验后持续补充。[`results(v38).csv`](results/results%28v38%29.csv)
 
 ## 🔬 BermudaScope 的求解路径
 
