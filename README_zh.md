@@ -2,16 +2,16 @@
 
 [English](README.md) · [v37 逐题结果](https://bermudascope-ai.github.io/miplib-2017-results/v37/) · [v38 逐题结果](https://bermudascope-ai.github.io/miplib-2017-results/v38/)
 
+本仓库展示 **BermudaScope（百慕大科研大模型系统）** 在 MIPLIB 2017 开放实例上的求解与探索。
+
 ## 🗓️ 时间线
 
-- **2026 年 9 月 24 日** · MIPLIB 官方发布 v37。[官网版本记录](https://miplib.zib.de/download.html)
-- **2026 年 12 月 3 日 18:29（北京时间）** · BermudaScope 首次公开 MIPLIB 结果，报告了 105 道改进。[首次部署记录](https://github.com/BermudaScope-AI/miplib-2017-results/actions/runs/47086533094)
-- **2026 年 12 月 5 日 17:06（北京时间）** · BermudaScope 发布本仓库所列的 **106 道基于 v37 的改进结果**，以及 `nucorsav` 的可行解。v37 尚未公布该实例的可行值。[原始 CSV 提交](https://github.com/BermudaScope-AI/miplib-2017-results/blob/c10ddb9b765eef49e8005ac50ec790a67b79de4d/results/results.csv) · [网页部署记录](https://github.com/BermudaScope-AI/miplib-2017-results/actions/runs/47502479075)
-- **2026 年 12 月 6 日** · MIPLIB 官方发布 v38。[官方公告](https://miplib.zib.de/news.html)
+- **2026 年 9 月 24 日** — MIPLIB 2017 发布 **v37**（212 道开放实例）。（[版本记录](https://miplib.zib.de/download.html)）
+- **2026 年 12 月 3 日 18:29（北京时间）** — BermudaScope 首次发布基于 v37 的结果，共 **105 道**开放实例取得改进。（[首次部署](https://github.com/BermudaScope-AI/miplib-2017-results/actions/runs/47086533094)）
+- **2026 年 12 月 5 日 17:06（北京时间）** — BermudaScope 发布基于 v37 的最终结果，包含 **106 道**改进和 `nucorsav` 的可行解（共 107 个通过复验的解）。（[CSV 提交](https://github.com/BermudaScope-AI/miplib-2017-results/blob/c10ddb9b765eef49e8005ac50ec790a67b79de4d/results/results.csv) · [部署记录](https://github.com/BermudaScope-AI/miplib-2017-results/actions/runs/47502479075)）
+- **2026 年 12 月 6 日** — MIPLIB 2017 发布 **v38**（210 道开放实例）。（[官方公告](https://miplib.zib.de/news.html)）
 
 ---
-
-本仓库展示 **BermudaScope（百慕大科研大模型系统）** 在 MIPLIB 2017 开放实例上的求解与探索。
 
 ## 📐 关于 MIPLIB 2017
 

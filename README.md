@@ -2,16 +2,16 @@
 
 [简体中文](README_zh.md) · [v37 Results](https://bermudascope-ai.github.io/miplib-2017-results/v37/) · [v38 Results](https://bermudascope-ai.github.io/miplib-2017-results/v38/)
 
+This repository documents **BermudaScope’s** exploration of open MIPLIB 2017 instances and the solutions it found.
+
 ## 🗓️ Timeline
 
-- **September 24, 2026** · MIPLIB released v37. [MIPLIB release history](https://miplib.zib.de/download.html)
-- **December 3, 2026 at 18:29 (UTC+8)** · BermudaScope first published its MIPLIB results and reported improvements on 105 instances. [First deployment](https://github.com/BermudaScope-AI/miplib-2017-results/actions/runs/47086533094)
-- **December 5, 2026 at 17:06 (UTC+8)** · BermudaScope published the **106 improvements shown here** against the v37 reference values, along with a feasible solution for `nucorsav`, which had no published feasible value in v37. [Original CSV commit](https://github.com/BermudaScope-AI/miplib-2017-results/blob/c10ddb9b765eef49e8005ac50ec790a67b79de4d/results/results.csv) · [Deployment record](https://github.com/BermudaScope-AI/miplib-2017-results/actions/runs/47502479075)
-- **December 6, 2026** · MIPLIB released v38. [MIPLIB announcement](https://miplib.zib.de/news.html)
+- **Sep 24, 2026** — MIPLIB 2017 **v37** released (212 open instances). ([Release history](https://miplib.zib.de/download.html))
+- **Dec 3, 2026, 18:29 (UTC+8)** — Initial BermudaScope release reporting improvements on **105** open instances against v37. ([First deployment](https://github.com/BermudaScope-AI/miplib-2017-results/actions/runs/47086533094))
+- **Dec 5, 2026, 17:06 (UTC+8)** — Final v37 snapshot with **106** improved instances and a feasible solution for `nucorsav` (107 verified solutions total). ([CSV commit](https://github.com/BermudaScope-AI/miplib-2017-results/blob/c10ddb9b765eef49e8005ac50ec790a67b79de4d/results/results.csv) · [Deployment](https://github.com/BermudaScope-AI/miplib-2017-results/actions/runs/47502479075))
+- **Dec 6, 2026** — MIPLIB 2017 **v38** released (210 open instances). ([Announcement](https://miplib.zib.de/news.html))
 
 ---
-
-This repository documents **BermudaScope’s** exploration of open MIPLIB 2017 instances and the solutions it found.
 
 ## 📐 About MIPLIB 2017
 
