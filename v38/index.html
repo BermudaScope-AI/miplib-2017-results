@@ -197,6 +197,20 @@ tbody th { z-index: 1; }
   .scroller { max-height: 62vh; }
   .scroll-hint { display: inline; }
 }
+.timeline-ongoing::after { border-color: var(--accent); box-shadow: 0 0 0 3px var(--orbit); }
+.timeline-ongoing .timeline-date { color: var(--improved-ink); font-weight: 650; white-space: nowrap; }
+@media (min-width: 761px) {
+  .timeline-entries { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .timeline-event:nth-last-child(2)::before { background: repeating-linear-gradient(to right, var(--accent) 0 3px, transparent 3px 7px); }
+}
+@media (max-width: 760px) {
+  .timeline-event { grid-template-columns: 7.25rem minmax(0, 1fr); }
+  .timeline-event:nth-last-child(2)::before {
+    background: linear-gradient(var(--rule), var(--rule)) top / 100% var(--node-y) no-repeat,
+      repeating-linear-gradient(to bottom, var(--accent) 0 3px, transparent 3px 7px) bottom / 100% calc(100% - var(--node-y)) no-repeat;
+  }
+  .timeline-ongoing::before { background: repeating-linear-gradient(to bottom, var(--accent) 0 3px, transparent 3px 7px); }
+}
 </style>
 </head>
 <body>
@@ -219,7 +233,7 @@ tbody th { z-index: 1; }
       </div>
       <dl class="metrics">
         <div class="metric"><dt>Open instances in v38</dt><dd>210</dd></div>
-        <div class="metric"><dt>Improved instances</dt><dd>41</dd></div>
+        <div class="metric"><dt>Improved instances</dt><dd>42</dd></div>
       </dl>
     </div>
   </section>
@@ -246,6 +260,12 @@ tbody th { z-index: 1; }
           <time class="timeline-date" datetime="2026-12-06">Dec 6, 2026</time>
           <div>
             <h3><a href="https://miplib.zib.de/news.html">MIPLIB v38 released</a></h3>
+          </div>
+        </li>
+        <li class="timeline-event timeline-ongoing">
+          <span class="timeline-date">Ongoing updates</span>
+          <div>
+            <h3><a href="#instances">BermudaScope’s v38 results</a></h3>
           </div>
         </li>
       </ol>
@@ -358,7 +378,7 @@ tbody th { z-index: 1; }
 <tr data-instance="liu" data-result="--"><th scope="row"><a href="https://miplib.zib.de/instance_details_liu.html">liu</a></th><td class="number"><button type="button" class="copy-number" aria-label="Copy comparison baseline for liu: 1076.0" disabled>1076.0</button></td><td class="number missing">--</td><td class="number missing">--</td><td><span class="result --">--</span></td></tr>
 <tr data-instance="lr1dr02vc05v8a-t360" data-result="--"><th scope="row"><a href="https://miplib.zib.de/instance_details_lr1dr02vc05v8a-t360.html">lr1dr02vc05v8a-t360</a></th><td class="number"><button type="button" class="copy-number" aria-label="Copy comparison baseline for lr1dr02vc05v8a-t360: 121524.5860054017" disabled>121524.5860054017</button></td><td class="number missing">--</td><td class="number missing">--</td><td><span class="result --">--</span></td></tr>
 <tr data-instance="lr1dr04vc05v17a-t360" data-result="--"><th scope="row"><a href="https://miplib.zib.de/instance_details_lr1dr04vc05v17a-t360.html">lr1dr04vc05v17a-t360</a></th><td class="number"><button type="button" class="copy-number" aria-label="Copy comparison baseline for lr1dr04vc05v17a-t360: 248532.5315894108" disabled>248532.5315894108</button></td><td class="number missing">--</td><td class="number missing">--</td><td><span class="result --">--</span></td></tr>
-<tr data-instance="lr1dr12vc10v70b-t360" data-result="--"><th scope="row"><a href="https://miplib.zib.de/instance_details_lr1dr12vc10v70b-t360.html">lr1dr12vc10v70b-t360</a></th><td class="number"><button type="button" class="copy-number" aria-label="Copy comparison baseline for lr1dr12vc10v70b-t360: 989795.604520138" disabled>989795.604520138</button></td><td class="number missing">--</td><td class="number missing">--</td><td><span class="result --">--</span></td></tr>
+<tr data-instance="lr1dr12vc10v70b-t360" data-result="improved"><th scope="row"><a href="https://miplib.zib.de/instance_details_lr1dr12vc10v70b-t360.html">lr1dr12vc10v70b-t360</a></th><td class="number"><button type="button" class="copy-number" aria-label="Copy comparison baseline for lr1dr12vc10v70b-t360: 989795.604520138" disabled>989795.604520138</button></td><td class="number"><button type="button" class="copy-number" aria-label="Copy verified objective for lr1dr12vc10v70b-t360: 989790.7345201380660791" disabled>989790.7345201380660791</button></td><td class="number"><button type="button" class="copy-number" aria-label="Copy absolute improvement for lr1dr12vc10v70b-t360: 4.8699999999339209" disabled>4.8699999999339209</button></td><td><span class="result improved">Improved</span></td></tr>
 <tr data-instance="lr2-22dr3-333vc4v17a-t60" data-result="--"><th scope="row"><a href="https://miplib.zib.de/instance_details_lr2-22dr3-333vc4v17a-t60.html">lr2-22dr3-333vc4v17a-t60</a></th><td class="number"><button type="button" class="copy-number" aria-label="Copy comparison baseline for lr2-22dr3-333vc4v17a-t60: -27926.19794000842" disabled>-27926.19794000842</button></td><td class="number missing">--</td><td class="number missing">--</td><td><span class="result --">--</span></td></tr>
 <tr data-instance="milo-v12-6-r1-75-1" data-result="--"><th scope="row"><a href="https://miplib.zib.de/instance_details_milo-v12-6-r1-75-1.html">milo-v12-6-r1-75-1</a></th><td class="number"><button type="button" class="copy-number" aria-label="Copy comparison baseline for milo-v12-6-r1-75-1: 1153756.39820567" disabled>1153756.39820567</button></td><td class="number missing">--</td><td class="number missing">--</td><td><span class="result --">--</span></td></tr>
 <tr data-instance="milo-v13-4-3d-4-0" data-result="--"><th scope="row"><a href="https://miplib.zib.de/instance_details_milo-v13-4-3d-4-0.html">milo-v13-4-3d-4-0</a></th><td class="number"><button type="button" class="copy-number" aria-label="Copy comparison baseline for milo-v13-4-3d-4-0: 358152.2621937089" disabled>358152.2621937089</button></td><td class="number missing">--</td><td class="number missing">--</td><td><span class="result --">--</span></td></tr>
