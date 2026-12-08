@@ -83,7 +83,12 @@ a { color: var(--accent); text-underline-offset: .2em; }
 .hero-copy { position: relative; max-width: 48rem; }
 h1 { margin: 0; font: 400 var(--text-title)/1.03 var(--font-title); letter-spacing: -.05em; text-wrap: balance; }
 h1 .edition { font-size: var(--text-metric); white-space: nowrap; }
+.edition-status { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem .6rem; margin: .72rem 0 0; color: var(--muted); font-size: var(--text-small); line-height: 1.4; }
+.edition-status-tag { padding: .17rem .55rem; border: 1px solid var(--rule); border-radius: 999px; background: var(--surface); color: var(--ink); font-weight: 650; }
+.edition-status-tag.status-ongoing { border-color: var(--orbit); background: var(--improved-fill); color: var(--improved-ink); }
+.edition-status time { white-space: nowrap; }
 .baseline { max-width: 39rem; margin: 1rem 0 0; color: var(--ink); font-size: var(--text-lead); line-height: 1.5; }
+.edition-status + .baseline { margin-top: .72rem; }
 .publication { max-width: 39rem; margin: .55rem 0 0; color: var(--muted); }
 .publication time, .instance-name { color: var(--ink); font-weight: 600; }
 .cosmos { position: absolute; z-index: -1; inset: 0 0 0 auto; width: min(47%, 35rem); overflow: hidden; pointer-events: none; background:
@@ -215,6 +220,7 @@ tbody th { z-index: 1; }
     <div class="hero-main">
       <div class="hero-copy">
         <h1 id="page-title">MIPLIB 2017 Results <span class="edition">(v37)</span></h1>
+        <p class="edition-status"><strong class="edition-status-tag">Archived</strong> <span>Results through <time datetime="2026-12-05">Dec 5, 2026</time></span></p>
         <p class="baseline">Independently verified feasible solutions that improve on the MIPLIB v37 baseline for 106 open instances, plus a feasible solution for <span class="instance-name">nucorsav</span>, which had no published feasible value in v37.</p>
         <p class="publication">These results use MIPLIB v37 as the baseline and were published prior to the release of v38.</p>
       </div>
