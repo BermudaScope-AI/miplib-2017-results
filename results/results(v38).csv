@@ -153,7 +153,7 @@ polygonpack3-15,https://miplib.zib.de/instance_details_polygonpack3-15.html,-556
 polygonpack4-10,https://miplib.zib.de/instance_details_polygonpack4-10.html,-53594508.70758325,,,,,,--,
 polygonpack4-15,https://miplib.zib.de/instance_details_polygonpack4-15.html,-63613643.56171419,,,,,,--,
 polygonpack4-7,https://miplib.zib.de/instance_details_polygonpack4-7.html,-51837758.96241999,-51837838.1023448969630699670134,79.1399249069630699670134,no,passes_tolerances,open,improved,
-polygonpack5-15,https://miplib.zib.de/instance_details_polygonpack5-15.html,-57934982.59153126,,,,,,--,
+polygonpack5-15,https://miplib.zib.de/instance_details_polygonpack5-15.html,-57934982.59153126,-57934983.92721558162,1.33568432162,no,zero_violations,open,improved,
 proteindesign121hz512p19,https://miplib.zib.de/instance_details_proteindesign121hz512p19.html,3382.0,,,,,,--,
 r4l4-02-tree-bounds-50,https://miplib.zib.de/instance_details_r4l4-02-tree-bounds-50.html,497771600.0,,,,,,--,
 ramos3,https://miplib.zib.de/instance_details_ramos3.html,186.0,,,,,,--,
